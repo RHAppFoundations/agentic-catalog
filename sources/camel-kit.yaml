@@ -1,0 +1,27 @@
+name: camel-kit
+product: Apache Camel
+description: Full-lifecycle AI skill kit for Apache Camel integration development
+repository: https://github.com/luigidemasi/camel-kit
+status: mature
+maintainers:
+  - luigidemasi
+
+skills:
+  - name: brainstorm
+    description: Explore integration patterns and Camel components for a use case
+  - name: plan
+    description: Design a Camel route architecture with component selection
+  - name: execute
+    description: Implement Camel routes from a plan
+  - name: verify
+    description: Test and validate Camel routes
+  - name: ship
+    description: Package and deploy Camel applications
+  - name: migrate
+    description: Migrate between Camel versions
+  - name: debug
+    description: Troubleshoot Camel route issues
+  - name: optimize
+    description: Performance tuning for Camel routes
+  - name: document
+    description: Generate documentation for Camel integrations

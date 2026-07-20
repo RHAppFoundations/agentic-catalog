@@ -1,0 +1,23 @@
+## RHAF Agentic Skills Index
+## Aggregated view of all federated skill sources.
+
+sources:
+  - name: camel-kit
+    file: sources/camel-kit.yaml
+    product: Apache Camel
+    type: skill-kit
+
+  - name: strimzi-mcp
+    file: sources/strimzi-mcp.yaml
+    product: Strimzi / Kafka
+    type: mcp-server
+
+  - name: apicurio
+    file: sources/apicurio.yaml
+    product: Apicurio Registry
+    type: mcp-server
+
+  - name: cross-product
+    file: sources/cross-product.yaml
+    product: RHAF (cross-product)
+    type: workflows

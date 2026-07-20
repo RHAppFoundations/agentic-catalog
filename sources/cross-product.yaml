@@ -1,0 +1,17 @@
+name: rhaf-cross-product
+product: RHAF (cross-product)
+description: Orchestrated workflows spanning multiple RHAF middleware products
+repository: https://github.com/RHAppFoundations/agentic-skills
+path: cross-product/
+status: planned
+
+skills:
+  - name: api-to-event
+    description: API-First to Event-Driven bridge (Apicurio + Kafka + Camel + Quarkus)
+    status: planned
+  - name: schema-to-deploy
+    description: Schema-driven development from registry to deployment (Apicurio + Quarkus + OpenShift)
+    status: planned
+  - name: app-modernization
+    description: Application modernization workflow (MTA + Quarkus + Camel + OpenShift)
+    status: planned

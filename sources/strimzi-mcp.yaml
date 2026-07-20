@@ -1,0 +1,14 @@
+name: strimzi-mcp-server
+product: Strimzi / Apache Kafka
+description: MCP server for Kafka topic management, consumer debugging, and Strimzi operator operations
+repository: https://github.com/see-quick/strimzi-mcp-server
+status: active
+maintainers:
+  - see-quick
+
+capabilities:
+  - topic-management: Create, configure, and manage Kafka topics
+  - user-management: Manage Kafka users and ACLs
+  - kafka-connect: Configure and manage KafkaConnect clusters
+  - mirror-maker: Set up and manage MirrorMaker2 replication
+  - cruise-control: Cluster rebalancing and optimization

@@ -1,0 +1,14 @@
+name: apicurio-registry-mcp
+product: Apicurio Registry
+description: MCP server for schema governance and API registry operations
+repository: https://github.com/Apicurio/apicurio-registry
+path: mcp/
+status: active
+maintainers:
+  - Apicurio
+
+capabilities:
+  - groups: Manage artifact groups in the registry
+  - artifacts: Create, update, and manage schema artifacts
+  - versions: Handle schema versioning and evolution
+  - search: Search and discover schemas across the registry
