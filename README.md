@@ -12,7 +12,7 @@ Upstream skill repos (source)              This repo (index)
 │ camel-kit                │          │ sources/             │
 │ strimzi-mcp-server       │ ──ref──▶│   camel-kit.yaml     │
 │ apicurio-registry/mcp    │          │   strimzi-mcp.yaml   │
-│ agentic-skills/cross-*   │          │   apicurio.yaml      │
+│ agentic-skills/cross-*   │          │   apicurio-mcp.yaml      │
 └──────────────────────────┘          │   cross-product.yaml │
                                       │ index.yaml           │
                                       └──────────────────────┘
@@ -26,7 +26,7 @@ agentic-catalog/
 ├── sources/            # One file per federated source
 │   ├── camel-kit.yaml
 │   ├── strimzi-mcp.yaml
-│   ├── apicurio.yaml
+│   ├── apicurio-mcp.yaml
 │   └── cross-product.yaml
 ├── README.md
 └── LICENSE

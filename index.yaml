@@ -13,7 +13,7 @@ sources:
     type: mcp-server
 
   - name: apicurio
-    file: sources/apicurio.yaml
+    file: sources/apicurio-mcp.yaml
     product: Apicurio Registry
     type: mcp-server
 
